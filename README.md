@@ -478,6 +478,7 @@ If you're also on a LeetCode journey, feel free to fork this repo, share ideas, 
 | [1148-article-views-i](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1148-article-views-i/) | Easy |
 | [1280-students-and-examinations](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1280-students-and-examinations/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
+| [1517-find-users-with-valid-e-mails](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1517-find-users-with-valid-e-mails/) | Easy |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1661-average-time-of-process-per-machine](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1661-average-time-of-process-per-machine/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1667-fix-names-in-a-table/) | Easy |

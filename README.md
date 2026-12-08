@@ -476,6 +476,7 @@ If you're also on a LeetCode journey, feel free to fork this repo, share ideas, 
 | [0584-find-customer-referee](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/0595-big-countries/) | Easy |
 | [0601-human-traffic-of-stadium](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Hard/0601-human-traffic-of-stadium/) | Hard |
+| [0620-not-boring-movies](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/0620-not-boring-movies/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1068-product-sales-analysis-i/) | Easy |
 | [1148-article-views-i](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1148-article-views-i/) | Easy |
 | [1280-students-and-examinations](https://github.com/VivekAja/LeetCode_Grind_Vivek/tree/main/LeetCode/Easy/1280-students-and-examinations/) | Easy |
